@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>فرم ورود</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="box">
+  <div class="login">
+    <div class="loginBx">
+
+      <h2>
+        <i class="fa-solid fa-right-to-bracket"></i>
+        ورود
+        <i class="fa-solid fa-heart"></i>
+      </h2>
+
+      <form method="POST">
+        <input type="text" name="username" placeholder="نام کاربری">
+        <input type="password" name="password" placeholder="رمز عبور">
+        <input type="submit" value="ورود">
+      </form>
+
+      <div class="group">
+        <a href="#">فراموشی رمز عبور</a>
+        <a href="#">ثبت‌نام</a>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
